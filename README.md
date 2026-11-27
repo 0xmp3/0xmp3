@@ -31,8 +31,6 @@ A LLaMA-style transformer in about 300 lines of PyTorch: RMSNorm, SwiGLU, RoPE, 
 
 A 32x32 sprite diffusion model written from scratch, 3,435,395 parameters, 24 minutes to train on 2,655 sprites. The interesting part is the measured failure: the extractor centres every crop, positional variance goes to zero, and MSE then survives only on solid rim-bounded shapes. Diversity matched the training data at a mean pairwise L1 of 0.100 against 0.114, which is what ruled mode collapse out.
 
-I run [Strata](https://github.com/0xmp3/Strata) with DeepSeek V4.1 at 256K context on a Radeon RX 9070 XT, with the engine self-built for `gfx1201` on Windows: 91/91 targets, 0 errors, about 11.8 tokens per second sustained. The build recipe is in [issue #4519](https://github.com/Niko1221/Strata/issues/4519).
-
 ## Open source
 
 41 merged pull requests to [RSPSApp/tsps](https://github.com/RSPSApp/tsps), a TypeScript OSRS client and server, all in November 2026. The project runs parallel agent workers under a claim and evidence protocol, so each PR carries a reproduction, the evidence that proves the fix, and an explicit list of what was not verified.
